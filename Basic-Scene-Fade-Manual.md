@@ -1,7 +1,7 @@
 # Introduction
 
 This manual shows you how to fade in at the start of a scene, or fade between scenes in Unity, using our Asset [Basic Scene
-Fade](https://assetstore.unity.com/packages/tools/gui/basic-scene-fade-113598).
+Fade](https://assetstore.unity.com/packages/tools/gui/basic-scene-fade-113598). If you like the Asset, please consider [leaving a review](https://assetstore.unity.com/packages/tools/gui/basic-scene-fade-113598#reviews) in the Asset Store. It will help me a lot.
 
 # Installation
 
