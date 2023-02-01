@@ -1,22 +1,20 @@
-# Basic Scene Fade Manual
-
-## Introduction
+# Introduction
 
 This manual shows you how to fade in at the start of a scene, or fade between scenes in Unity, using our Asset [Basic Scene
 Fade](https://assetstore.unity.com/packages/tools/gui/basic-scene-fade-113598).
 
-## Installation
+# Installation
 
 Basic Scene Fade is available [via the Asset Store](https://assetstore.unity.com/packages/tools/gui/basic-scene-fade-113598).
 
-## Fading in at the start of a scene
+# Fading in at the start of a scene
 1. Locate the **FadeInOnStart** Prefab in the folder **BasicSceneFade/Prefabs** and drag it into your
 scene.
 2. Launch the scene by pressing Unity’s **Play button**.
 
 You should now see a fade in animation.
 
-## Fading to another scene
+# Fading to another scene
 1. Locate the **FadeTransition** Prefab in the folder **BasicSceneFade/Prefabs** and drag it into your
 scene.
 
@@ -48,7 +46,7 @@ add the Prefab to every scene from which you want to start a transition.
 present in the scene. When multiple **FadeTransition** components are present, it can be
 unpredictable which one is used.
 
-## Fading to another scene with less code
+# Fading to another scene with less code
 
 To start a fade transition with a shorter line of code, you can add the following line of code to the
 top of your script:
@@ -71,7 +69,7 @@ FadeTransition.Instance.FadeToScene(0);
 
 where you replace `0` by the build index of the next scene.
 
-## Fading to another scene without code
+# Fading to another scene without code
 
 You can also set up fade transitions without any code. For example, you can set up a Button
 which starts a transition to another scene when it is pressed.
@@ -109,9 +107,9 @@ The transition only works if the new scene has been added to your project’s **
 To open the Build Settings window, select **File** > **Build Settings**. To add a scene to the **Build**
 **Settings**, you can drag a scene asset into the **Scenes in Build** list.
 
-## Customising the fade effect
+# Customising the fade effect
 
-To customise your fade effect, select your scene’s FadeInOnStart or FadeTransition
+To customise your fade effect, select your scene’s **FadeInOnStart** or **FadeTransition**
 GameObject in the Hierarchy and locate its properties in the Inspector. You can edit the following
 properties:
 * **Fade Color**: the color used for the fade effect
